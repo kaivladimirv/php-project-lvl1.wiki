@@ -14,4 +14,4 @@
       lint: 
           composer exec --verbose phpcs -- --standard=PSR12 src bin
       ``` 
-8. [Double Dash](https://unix.stackexchange.com/questions/11376/what-does-double-dash-mean-also-known-as-bare-double-dash);
+8. [Double Dash (--)](https://unix.stackexchange.com/questions/11376/what-does-double-dash-mean-also-known-as-bare-double-dash);
