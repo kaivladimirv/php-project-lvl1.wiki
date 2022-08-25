@@ -28,3 +28,4 @@
 18. [Ошибки именования в программировании](https://ru.hexlet.io/blog/posts/naming-errors-1);
 19. [Нисходящее и восходящее проектирование](https://ru.hexlet.io/blog/posts/sovershennyy-kod-nishodyaschee-i-voshodyaschee-proektirovanie);
 20. [Предикаты](https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%B8%D0%BA%D0%B0%D1%82) (https://ru.code-basics.com/languages/javascript/lessons/predicates);
+21. [Нормализация данных](https://ru.hexlet.io/blog/posts/sovershennyy-kod-normalizatsiya-dannyh);
