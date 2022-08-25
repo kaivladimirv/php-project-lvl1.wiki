@@ -6,6 +6,9 @@
 6. [CodeClimate](https://codeclimate.com/). Онлайн-сервис отслеживает качество кода (базовое) в автоматическом режиме;
 7. PHP_CodeSniffer. Линтер. Программа, отвечающая за проверку кода на соответствие стандартам, называются линтерами. 
    * Добавьте в require-dev зависимости squizlabs/php_codesniffer; 
+      ```
+      composer require --dev squizlabs/php_codesniffer 
+      ``` 
    * Добавить в Makefile команду lint, которая будет запускать линтер: 
       ```
       lint: 
