@@ -3,3 +3,4 @@
 3. Что такое [Шебанг](https://goo.gl/p7IdS8)?   
 4. Как работать с [bin](https://getcomposer.org/doc/articles/vendor-binaries.md) в Composer;
 5. [Семантическое версионирование](https://semver.org/lang/ru/);
+6. [CodeClimate](https://codeclimate.com/) Онлайн-сервис отслеживает качество кода (базовое) в автоматическом режиме;
