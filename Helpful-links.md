@@ -16,3 +16,4 @@
       ``` 
 8. [Double Dash (--)](https://unix.stackexchange.com/questions/11376/what-does-double-dash-mean-also-known-as-bare-double-dash);
 9. [Скрипты, модули и библиотеки](https://ru.hexlet.io/blog/posts/skripty-moduli-i-biblioteki);
+10. [Don’t repeat yourself];(https://ru.wikipedia.org/wiki/Don%E2%80%99t_repeat_yourself) 
