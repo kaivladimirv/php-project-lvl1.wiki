@@ -5,8 +5,9 @@
 5. [Семантическое версионирование](https://semver.org/lang/ru/);
 6. [CodeClimate](https://codeclimate.com/). Онлайн-сервис отслеживает качество кода (базовое) в автоматическом режиме;
 7. PHP_CodeSniffer. Линтер. Программа, отвечающая за проверку кода на соответствие стандартам, называются линтерами. 
-   а) Добавьте в require-dev зависимости squizlabs/php_codesniffer; 
-   б) Добавить в Makefile команду lint, которая будет запускать линтер: 
+   * Добавьте в require-dev зависимости squizlabs/php_codesniffer; 
+   * Добавить в Makefile команду lint, которая будет запускать линтер: 
       ```
-      composer exec --verbose phpcs -- --standard=PSR12 src bin
+      lint: 
+          composer exec --verbose phpcs -- --standard=PSR12 src bin
       ``` 
