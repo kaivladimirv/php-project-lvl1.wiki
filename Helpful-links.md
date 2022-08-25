@@ -5,7 +5,7 @@
 5. [Семантическое версионирование](https://semver.org/lang/ru/);
 6. [CodeClimate](https://codeclimate.com/). Онлайн-сервис отслеживает качество кода (базовое) в автоматическом режиме;
 7. PHP_CodeSniffer. Линтер. Программа, отвечающая за проверку кода на соответствие стандартам, называются линтерами. 
-   * Добавьте в require-dev зависимости squizlabs/php_codesniffer; 
+   * Добавьте в require-dev зависимость squizlabs/php_codesniffer
       ```
       composer require --dev squizlabs/php_codesniffer 
       ``` 
