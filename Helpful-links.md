@@ -30,4 +30,5 @@
 20. [Предикаты](https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%B8%D0%BA%D0%B0%D1%82) (https://ru.code-basics.com/languages/javascript/lessons/predicates);
 21. [Нормализация данных](https://ru.hexlet.io/blog/posts/sovershennyy-kod-normalizatsiya-dannyh);
 22. [Как писать README.md](https://bulldogjob.com/readme/how-to-write-a-good-readme-for-your-github-project);
-23. [Пример README.md](https://github.com/elsewhencode/project-guidelines/blob/master/README.sample.md)(https://gist.github.com/glnds/c4e96429b5f138ced8fbe05e37a22807);
+23. [Пример README.md #1](https://github.com/elsewhencode/project-guidelines/blob/master/README.sample.md);
+24. [Пример README.md #2](https://gist.github.com/glnds/c4e96429b5f138ced8fbe05e37a22807);
